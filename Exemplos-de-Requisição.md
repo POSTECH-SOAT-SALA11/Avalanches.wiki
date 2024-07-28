@@ -30,7 +30,7 @@ Exemplo de Requisição:
   ]
 }`
 
-2. Consulta de Produto
+### 2. Consulta de Produto
 
 - Rota: /avalanches/v1/produto/{categoriaProduto}
 
@@ -41,7 +41,7 @@ Exemplo de Requisição:
 `avalanches/v1/produto/LANCHE`
 
 
-3. Atualização de Produto
+### 3. Atualização de Produto
 
 - Rota: /avalanches/v1/produto/{id}
 
@@ -70,7 +70,7 @@ Exemplo de Requisição:
   ]
 }`
 
-4. Exclusão de produto
+### 4. Exclusão de produto
 - Rota: /avalanches/v1/produto/{id}
 - Método HTTP: DELETE
 
