@@ -1,13 +1,14 @@
 ****API Samples****
 
 1. Cadastrar produto
-   Rota: /avalanches/v1/produto
-Método: Post
+
+- Rota: /avalanches/v1/produto
+
+- Método: Post
 
 Exemplo de Requisição:
 
 `{
-  "id": 0,
   "valor": 10,
   "quantidade": 30,
   "categoria": "LANCHE",
@@ -30,8 +31,8 @@ Exemplo de Requisição:
 
 2. Cadastrar Cliente
 
-   Rota: /avalanches/v1/cliente
-   Método: Post
+- Rota: /avalanches/v1/cliente
+- Método: Post
 
 Exemplo de Requisição:
 
@@ -43,8 +44,8 @@ Exemplo de Requisição:
 
 3. Cadastrar Pedido
 
-   Rota: /avalanches/v1/pedido
-   Método: Post
+- Rota: /avalanches/v1/pedido
+- Método: Post
 
 Exemplo de Requisição:
 
