@@ -4,7 +4,7 @@ Cadastrar Produto
 Post
 /avalanches/v1/produto
 
-{
+`{
   "id": 0,
   "valor": 10,
   "quantidade": 30,
@@ -23,4 +23,4 @@ Post
       ]
     }
   ]
-}
+}`
