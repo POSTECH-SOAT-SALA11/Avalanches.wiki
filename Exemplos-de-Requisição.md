@@ -47,7 +47,7 @@ Exemplo de Requisição:
 
 - Rota: /avalanches/v1/produto/{id}
 
-- Método: PUT
+- Método HTTP: PUT
 
 Exemplo de Requisição:
 
@@ -86,7 +86,7 @@ Exemplo de Requisição:
 ### 2.1. Cadastro de Cliente
 
 - Rota: /avalanches/v1/cliente
-- Método: Post
+- Método HTTP: POST
 
 Exemplo de Requisição:
 
@@ -119,7 +119,7 @@ Exemplo de Requisição:
 ### 3.1. Cadastrar Pedido
 
 - Rota: /avalanches/v1/pedido
-- Método: Post
+- Método HTTP: POST
 
 Exemplo de Requisição:
 
@@ -150,7 +150,7 @@ Exemplo de Requisição:
 ### 3.2. Listagem de Pedido
 
 - Rota: /avalanches/v1/pedido
-- Método: Post
+- Método HTTP: GET
 
 Exemplo de Requisição:
 
