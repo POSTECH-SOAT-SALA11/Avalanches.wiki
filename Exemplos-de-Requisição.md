@@ -81,22 +81,9 @@ Exemplo de Requisição:
 `avalanches/v1/produto/20`
 
 
-## Cliente
+## 2. Cliente
 
-### 1. Cadastro de Cliente
-
-- Rota: /avalanches/v1/cliente
-- Método: Post
-
-Exemplo de Requisição:
-
-`{
-  "nome": "Romario Silva",
-  "cpf": "36184114050",
-  "email": "romario.silva@example.com"
-}`
-
-### 2. Cadastro de Cliente
+### 2.1. Cadastro de Cliente
 
 - Rota: /avalanches/v1/cliente
 - Método: Post
@@ -109,7 +96,23 @@ Exemplo de Requisição:
   "email": "romario.silva@example.com"
 }`
 
+### 2.2. Identificação de Cliente
 
+- Rota: /avalanches/v1/cliente/{cpf}
+- Método HTTP: GET
+
+Exemplo de Requisição:
+
+`/avalanches/v1/cliente/36184114050`
+
+### 2.3. Exclusão de Cliente
+
+- Rota: /avalanches/v1/cliente/{cpf}/excluir
+- Método HTTP: DELETE
+
+Exemplo de Requisição:
+
+`/avalanches/v1/cliente/12345678900/excluir`
 
 ## Pedido
 
