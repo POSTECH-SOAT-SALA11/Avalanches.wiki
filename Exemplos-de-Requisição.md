@@ -2,9 +2,9 @@
 
 URL base: http://localhost:8081/swagger-ui/index.html
 
-## Produto
+## 1. Produto
 
-### 1. Cadastro de Produto
+### 1.1. Cadastro de Produto
 
 - Rota: /avalanches/v1/produto
 
@@ -32,7 +32,7 @@ Exemplo de Requisição:
   ]
 }`
 
-### 2. Consulta de Produto
+### 1.2. Consulta de Produto
 
 - Rota: /avalanches/v1/produto/{categoriaProduto}
 
@@ -43,7 +43,7 @@ Exemplo de Requisição:
 `avalanches/v1/produto/LANCHE`
 
 
-### 3. Atualização de Produto
+### 1.3. Atualização de Produto
 
 - Rota: /avalanches/v1/produto/{id}
 
@@ -72,7 +72,7 @@ Exemplo de Requisição:
   ]
 }`
 
-### 4. Exclusão de produto
+### 1.4. Exclusão de produto
 - Rota: /avalanches/v1/produto/{id}
 - Método HTTP: DELETE
 
@@ -95,6 +95,20 @@ Exemplo de Requisição:
   "cpf": "36184114050",
   "email": "romario.silva@example.com"
 }`
+
+### 2. Cadastro de Cliente
+
+- Rota: /avalanches/v1/cliente
+- Método: Post
+
+Exemplo de Requisição:
+
+`{
+  "nome": "Romario Silva",
+  "cpf": "36184114050",
+  "email": "romario.silva@example.com"
+}`
+
 
 
 ## Pedido
