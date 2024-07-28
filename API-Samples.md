@@ -1,10 +1,10 @@
 ****API Samples****
 
-Cadastrar Produto
+1. Cadastrar produto
+   Rota: /avalanches/v1/produto
+   Método: Post
 
-Post
-
-/avalanches/v1/produto
+Exemplo de Requisição:
 
 `{
   "id": 0,
@@ -27,9 +27,13 @@ Post
   ]
 }`
 
-Cadastrar Cliente
 
-Post
+2. Cadastrar Cliente
+
+   Rota: /avalanches/v1/cliente
+   Método: Post
+
+Exemplo de Requisição:
 
 `{
   "nome": "Romario Silva",
