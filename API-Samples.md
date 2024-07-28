@@ -24,3 +24,11 @@ Post
     }
   ]
 }`
+
+Cadastrar Cliente
+Post
+`{
+  "nome": "Romario Silva",
+  "cpf": "36184114050",
+  "email": "romario.silva@example.com"
+}`
