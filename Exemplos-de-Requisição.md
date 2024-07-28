@@ -80,7 +80,9 @@ Exemplo de Requisição:
 
 `avalanches/v1/produto/20`
 
-2. Cadastrar Cliente
+## Cliente
+
+### 1. Cadastro de Cliente
 
 - Rota: /avalanches/v1/cliente
 - Método: Post
