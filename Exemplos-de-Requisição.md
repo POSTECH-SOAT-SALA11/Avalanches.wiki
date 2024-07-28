@@ -2,7 +2,7 @@
 
 1. Cadastrar produto
    Rota: /avalanches/v1/produto
-   Método: Post
+Método: Post
 
 Exemplo de Requisição:
 
