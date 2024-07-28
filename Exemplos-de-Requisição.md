@@ -114,9 +114,9 @@ Exemplo de Requisição:
 
 `/avalanches/v1/cliente/12345678900/excluir`
 
-## Pedido
+## 3. Pedido
 
-1. Cadastrar Pedido
+### 3.1. Cadastrar Pedido
 
 - Rota: /avalanches/v1/pedido
 - Método: Post
@@ -147,9 +147,20 @@ Exemplo de Requisição:
   "IdCliente": 1
 }`
 
-4. Cadastrar Pedido
+### 3.2. Listagem de Pedido
 
 - Rota: /avalanches/v1/pedido
 - Método: Post
 
 Exemplo de Requisição:
+
+`/avalanches/v1/pedido`
+
+### 3.3. Atualização de Status de Pedido
+
+- Rota: /avalanches/v1/pedido/{idPedido}
+- Método HTTP: PUT
+
+Exemplo de Requisição:
+
+`/avalanches/v1/pedido`
