@@ -1,7 +1,9 @@
 ****API Samples****
 
 Cadastrar Produto
+
 Post
+
 /avalanches/v1/produto
 
 `{
@@ -26,7 +28,9 @@ Post
 }`
 
 Cadastrar Cliente
+
 Post
+
 `{
   "nome": "Romario Silva",
   "cpf": "36184114050",
