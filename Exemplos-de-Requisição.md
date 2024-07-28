@@ -2,15 +2,55 @@
 
 URL base: http://localhost:8081/swagger-ui/index.html
 
-1. Cadastrar produto
+1. Cadastrar Produto
 
 - Rota: /avalanches/v1/produto
 
-- Método: Post
+- Método HTTP: POST
 
 Exemplo de Requisição:
 
 `{
+  "valor": 10,
+  "quantidade": 30,
+  "categoria": "LANCHE",
+  "nome": "XAvalanche",
+  "descricao": "XAvalanche com molho da casa",
+  "imagens": [
+    {
+      "id": 0,
+      "nome": "XAvalanche_frente",
+      "descricao": "Imagem XAvalanche",
+      "tipoConteudo": "jpg",
+      "tamanho": 10,
+      "conteudo": [
+        "1"
+      ]
+    }
+  ]
+}`
+
+2. Consulta de Produto
+
+- Rota: /avalanches/v1/produto/{categoriaProduto}
+
+- Método HTTP: GET
+
+Exemplo de Requisição:
+
+`avalanches/v1/produto/LANCHE`
+
+
+2. Alterar Produto
+
+- Rota: /avalanches/v1/produto/{id}
+
+- Método: PUT
+
+Exemplo de Requisição:
+
+`{
+  "id": 0,
   "valor": 10,
   "quantidade": 30,
   "categoria": "LANCHE",
@@ -74,3 +114,10 @@ Exemplo de Requisição:
   ],
   "IdCliente": 1
 }`
+
+4. Cadastrar Pedido
+
+- Rota: /avalanches/v1/pedido
+- Método: Post
+
+Exemplo de Requisição:
