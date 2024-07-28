@@ -40,3 +40,34 @@ Exemplo de Requisição:
   "cpf": "36184114050",
   "email": "romario.silva@example.com"
 }`
+
+3. Cadastrar Pedido
+
+   Rota: /avalanches/v1/pedido
+   Método: Post
+
+Exemplo de Requisição:
+
+`{
+  "valor": 48,
+  "dataCriacao": "2024-07-28T16:50:56.325Z",
+  "dataFinalizacao": "2024-07-28T16:50:56.325Z",
+  "listaProduto": [
+    {
+      "idProduto": 1,
+      "quantidade": 1,
+      "valorUnitario": 10.5
+    },
+    {
+      "idProduto": 2,
+      "quantidade": 2,
+      "valorUnitario": 8.75
+    },
+    {
+      "idProduto": 3,
+      "quantidade": 1,
+      "valorUnitario": 20
+    }
+  ],
+  "IdCliente": 1
+}`
