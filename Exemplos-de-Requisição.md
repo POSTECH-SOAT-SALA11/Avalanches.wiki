@@ -80,6 +80,7 @@ Exemplo de Requisição:
 
 `avalanches/v1/produto/20`
 
+
 ## Cliente
 
 ### 1. Cadastro de Cliente
@@ -95,7 +96,10 @@ Exemplo de Requisição:
   "email": "romario.silva@example.com"
 }`
 
-3. Cadastrar Pedido
+
+## Pedido
+
+1. Cadastrar Pedido
 
 - Rota: /avalanches/v1/pedido
 - Método: Post
