@@ -145,4 +145,4 @@ Exemplo:
 
 Exemplo:
 
-`/avalanches/v1/pedido`
+`avalanches/v1/pedido/2`
