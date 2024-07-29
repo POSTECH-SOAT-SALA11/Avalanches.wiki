@@ -33,26 +33,8 @@ Exemplo de Requisição:
 
 Exemplo:
 
-`{
-  "id": 0,
-  "valor": 10,
-  "quantidade": 30,
-  "categoria": "LANCHE",
-  "nome": "XAvalanche",
-  "descricao": "XAvalanche com molho da casa",
-  "imagens": [
-    {
-      "id": 0,
-      "nome": "XAvalanche_frente",
-      "descricao": "Imagem XAvalanche",
-      "tipoConteudo": "jpg",
-      "tamanho": 10,
-      "conteudo": [
-        "1"
-      ]
-    }
-  ]
-}`
+[AtualizarProduto.json](https://github.com/user-attachments/files/16420113/AtualizarProduto.json)
+
 
 ### 1.4. Exclusão de produto
 - Rota: /avalanches/v1/produto/{id}
