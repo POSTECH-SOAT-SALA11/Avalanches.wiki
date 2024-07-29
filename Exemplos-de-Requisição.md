@@ -10,7 +10,7 @@ Swagger: http://localhost:8081/swagger-ui/index.html
 
 - Método HTTP: POST
 
-Exemplo de Requisição:
+Exemplo:
 
 [CadastrarProduto.json](https://github.com/user-attachments/files/16405896/CadastrarProduto.json)
 
@@ -31,7 +31,7 @@ Exemplo de Requisição:
 
 - Método HTTP: PUT
 
-Exemplo de Requisição:
+Exemplo:
 
 `{
   "id": 0,
@@ -58,7 +58,7 @@ Exemplo de Requisição:
 - Rota: /avalanches/v1/produto/{id}
 - Método HTTP: DELETE
 
-Exemplo de Requisição:
+Exemplo:
 
 `avalanches/v1/produto/20`
 
@@ -83,7 +83,7 @@ Exemplo de Requisição:
 - Rota: /avalanches/v1/cliente/{cpf}
 - Método HTTP: GET
 
-Exemplo de Requisição:
+Exemplo:
 
 `/avalanches/v1/cliente/36184114050`
 
@@ -103,7 +103,7 @@ Exemplo de Requisição:
 - Rota: /avalanches/v1/pedido
 - Método HTTP: POST
 
-Exemplo de Requisição:
+Exemplo:
 
 `{
   "valor": 48,
@@ -134,7 +134,7 @@ Exemplo de Requisição:
 - Rota: /avalanches/v1/pedido
 - Método HTTP: GET
 
-Exemplo de Requisição:
+Exemplo:
 
 `/avalanches/v1/pedido`
 
@@ -143,6 +143,6 @@ Exemplo de Requisição:
 - Rota: /avalanches/v1/pedido/{idPedido}
 - Método HTTP: PUT
 
-Exemplo de Requisição:
+Exemplo:
 
 `/avalanches/v1/pedido`
