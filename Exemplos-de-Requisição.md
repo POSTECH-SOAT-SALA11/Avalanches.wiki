@@ -12,7 +12,7 @@ Swagger: http://localhost:8081/swagger-ui/index.html
 
 Exemplo de Requisição:
 
-`{
+`````{
   "valor": 10,
   "quantidade": 30,
   "categoria": "LANCHE",
