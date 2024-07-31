@@ -155,11 +155,11 @@ Exemplo: `/avalanches/v1/pagamento/status/1`
 
 # Ordem de execução para testes
 
-1. Crie um ou mais produtos através do endpoint de "Cadastro de Produto"
-2. Obtenha os Ids dos produtos através do endpoint de "Consulta de Produtos Por Categoria"
-3. Crie um novo cliente através do endpoint de "Cadastro de Cliente"
-4. Obtenha o Id do cliente através do endpoint de "Identificação de Cliente"
-5. Crie um novo pedido através do endpoint "Cadastrar Pedido"
-6. Execute o endepoint "Webhook para status de pagamento"
-7. Execute o endpoint "Consulta status de pagamento"
-8. Consulte os pedidos criados através do endpoint "Listagem de Pedidos"
+1. Crie um ou mais produtos através do endpoint de "1.1. Cadastro de Produto"
+2. Obtenha os Ids dos produtos através do endpoint de "1.2. Consulta de Produtos Por Categoria"
+3. Crie um novo cliente através do endpoint de "2.1. Cadastro de Cliente"
+4. Obtenha o Id do cliente através do endpoint de "2.2. Identificação de Cliente"
+5. Crie um novo pedido através do endpoint "3.1. Cadastrar Pedido"
+6. Execute o endpoint "4.1. Webhook para status de pagamento"
+7. Execute o endpoint "4.2. Consulta status de pagamento"
+8. Consulte os pedidos criados através do endpoint "3.2. Listagem de Pedidos"
