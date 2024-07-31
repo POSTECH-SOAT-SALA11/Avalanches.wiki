@@ -133,7 +133,7 @@ Exemplo:
 
 # Ordem de execução para testes
 
-1. Cadastro de Produto
+1. Criei um ou mais produtos através do endpoint de "Cadastro de Produto"
 2. Obtenha os Ids dos produtos através do endpoint de "Consulta de Produtos Por Categoria"
 3. Criei um novo cliente através do endpoint de "Cadastro de Cliente"
 4. Obtenha o Id do cliente através do endpoint de "Identificação de Cliente"
