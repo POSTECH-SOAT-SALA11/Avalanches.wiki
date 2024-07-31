@@ -1,8 +1,8 @@
 # APIs
 
-URL base: http://localhost:8081/
+URL base: http://localhost:8080/
 
-Swagger: http://localhost:8081/swagger-ui/index.html
+Swagger: http://localhost:8080/swagger-ui/index.html
 
 ## 1. Produto
 
