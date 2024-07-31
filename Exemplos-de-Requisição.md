@@ -131,11 +131,35 @@ Exemplo:
 
 `avalanches/v1/pedido/2`
 
+## 4. Pagamento
+
+### 4.1. Webhook para status de pagamento
+
+- Rota: /avalanches/v1/pagamento/webhook
+- Método HTTP: POST
+
+Exemplo: 
+
+`{
+  "idPedido": 1,
+  "status": "APROVADO"
+}`
+
+### 4.2. Consulta status de pagamento
+
+- Rota: /avalanches/v1/pagamento/status/{idPedido}
+- Método HTTP: GET
+
+Exemplo: `/avalanches/v1/pagamento/status/1`
+
+
 # Ordem de execução para testes
 
-1. Criei um ou mais produtos através do endpoint de "Cadastro de Produto"
+1. Crie um ou mais produtos através do endpoint de "Cadastro de Produto"
 2. Obtenha os Ids dos produtos através do endpoint de "Consulta de Produtos Por Categoria"
 3. Criei um novo cliente através do endpoint de "Cadastro de Cliente"
 4. Obtenha o Id do cliente através do endpoint de "Identificação de Cliente"
 5. Crie um novo pedido através do endpoint "Cadastrar Pedido"
-6. Consulte os pedidos criados através do endpoint "Listagem de Pedidos"
+6. Execute o endepoint "Webhook para status de pagamento"
+7. Execute o endpoint "Consulta status de pagamento"
+8. Consulte os pedidos criados através do endpoint "Listagem de Pedidos"
