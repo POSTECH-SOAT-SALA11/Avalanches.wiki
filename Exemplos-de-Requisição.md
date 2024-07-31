@@ -1,4 +1,4 @@
-# APIS
+# APIs
 
 URL base: http://localhost:8081/
 
@@ -16,7 +16,7 @@ Exemplo:
 
 [CadastrarProduto.json](https://github.com/user-attachments/files/16405896/CadastrarProduto.json)
 
-### 1.2. Consulta de Produto
+### 1.2. Consulta de Produtos Por Categoria
 
 - Rota: /avalanches/v1/produto/{categoriaProduto}
 
@@ -113,7 +113,7 @@ Exemplo:
   "IdCliente": 1
 }`
 
-### 3.2. Listagem de Pedido
+### 3.2. Listagem de Pedidos
 
 - Rota: /avalanches/v1/pedido
 - Método HTTP: GET
@@ -130,3 +130,12 @@ Exemplo:
 Exemplo:
 
 `avalanches/v1/pedido/2`
+
+# Ordem de execução para testes
+
+1. Cadastro de Produto
+2. Obtenha os Ids dos produtos através do endpoint de "Consulta de Produtos Por Categoria"
+3. Criei um novo cliente através do endpoint de "Cadastro de Cliente"
+4. Obtenha o Id do cliente através do endpoint de "Identificação de Cliente"
+5. Crie um novo pedido através do endpoint "Cadastrar Pedido"
+6. Consulte os pedidos criados através do endpoint "Listagem de Pedidos"
