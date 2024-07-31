@@ -157,7 +157,7 @@ Exemplo: `/avalanches/v1/pagamento/status/1`
 
 1. Crie um ou mais produtos através do endpoint de "Cadastro de Produto"
 2. Obtenha os Ids dos produtos através do endpoint de "Consulta de Produtos Por Categoria"
-3. Criei um novo cliente através do endpoint de "Cadastro de Cliente"
+3. Crie um novo cliente através do endpoint de "Cadastro de Cliente"
 4. Obtenha o Id do cliente através do endpoint de "Identificação de Cliente"
 5. Crie um novo pedido através do endpoint "Cadastrar Pedido"
 6. Execute o endepoint "Webhook para status de pagamento"
